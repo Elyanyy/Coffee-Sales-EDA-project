@@ -15,8 +15,8 @@ Customer identifier (card for repeat tracking)
 
 #### Data Loading & Inspection
 
-Imported two independent CSV datasets
-Examined shape, data types, and first 5 rows for each dataset
+Imported two independent CSV datasets\
+Examined shape, data types, and first 5 rows for each dataset\
 Checked for null values and duplicate records
 
 #### Data Quality Checks
